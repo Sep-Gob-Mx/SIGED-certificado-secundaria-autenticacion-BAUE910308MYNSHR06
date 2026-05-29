@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-BAUE910308MYNSHR06
+BAUE910308MYNSHR06
